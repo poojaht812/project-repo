@@ -1,6 +1,10 @@
+yum install git -y
 git init
+git status
 git add test.txt
 git commit -m "added new file"
 git branch -M main
+git checkout -b staging
 git remote add origin https://github.com/poojaht812/project-repo.git
+git remote -v
 git push -u origin staging
